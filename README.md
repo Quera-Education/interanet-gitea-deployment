@@ -28,7 +28,7 @@ Minimum recommended:
 
 Clone the repository:
 ```
-git clone <repo>
+git clone https://git.amiirkhl.ir/interanet/gitea-deployment.git
 cd gitea-deployment
 ```
 
