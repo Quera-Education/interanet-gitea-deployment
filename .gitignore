@@ -1,0 +1,12 @@
+.env
+
+gitea-data/
+
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
+
+custom-ssl/
