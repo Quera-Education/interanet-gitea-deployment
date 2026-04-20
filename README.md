@@ -30,7 +30,7 @@ You'll need a Linux server (Ubuntu or Debian recommended) with the following:
 ### 1. Clone the repository
 
 ```bash
-git clone https://git.amiirkhl.ir/interanet/gitea-deployment.git
+git clone https://github.com/Quera-Education/interanet-gitea-deployment.git
 cd gitea-deployment
 ```
 
